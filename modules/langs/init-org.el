@@ -218,7 +218,7 @@ unwanted space when exporting org-mode to html."
 (use-package org-re-reveal
   :config
   (setq org-re-reveal-root (concat "file://" (expand-file-name (concat my-etc-dir "reveal.js")))
-        org-re-reveal-revealjs-version "4"))
+        org-re-reveal-revealjs-version "6"))
 
 
 
