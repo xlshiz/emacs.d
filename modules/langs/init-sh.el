@@ -40,7 +40,7 @@
                        (re-search-forward
                         "[^\\]\\(\\$\\)\\({.+?}\\|\\<[a-zA-Z0-9_]+\\|[@*#!]\\)"
                         limit t))
-                 (not (eq (nth 3 (syntax-ppss)) ?\"))))
+                 (not (eq (nth 3 (save-match-data (syntax-ppss))) ?\"))))
         res)))
 
   (defun +sh--match-command-subst-in-quotes (limit)
@@ -51,7 +51,7 @@
             (and (setq res
                        (re-search-forward "[^\\]\\(\\$(.+?)\\|`.+?`\\)"
                                           limit t))
-                 (not (eq (nth 3 (syntax-ppss)) ?\"))))
+                 (not (eq (nth 3 (save-match-data (syntax-ppss))) ?\"))))
         res)))
   ;; 1. Fontifies variables in double quotes
   ;; 2. Fontify command substitution in double quotes
