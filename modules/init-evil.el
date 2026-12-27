@@ -208,6 +208,7 @@
     (evil-collection-init 'magit)
     (evil-collection-init 'magit-section)
     (evil-collection-init 'magit-todos)
+    (evil-collection-init 'diff-hl)
     (evil-collection-init 'forge)
     (evil-collection-init 'custom)
     (evil-collection-init 'ibuffer)
@@ -218,6 +219,7 @@
     (evil-collection-init 'macrostep)
     (evil-collection-init 'vundo)
     (evil-collection-init 'info)
+    (evil-collection-init 'agent-shell)
     (evil-collection-init 'eat)
     (evil-collection-init 'vterm))
 
