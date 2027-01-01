@@ -197,7 +197,9 @@
   (add-hook! 'diff-mode-hook
     (lambda ()
       (when (string-match-p "\\*agent-shell-diff\\*" (buffer-name))
-        (evil-emacs-state)))))
+        (evil-emacs-state))))
+  (setq agent-shell-show-config-icons nil
+        agent-shell-header-style 'text))
 
 (provide 'init-prog)
 ;;; init-prog.el ends here
